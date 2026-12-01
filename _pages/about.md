@@ -18,7 +18,7 @@ I received my Ph.D. in Data Science from [New York University](https://cds.nyu.e
 My research centers on **reliable estimation and uncertainty quantification**, from statistical theory to large-scale applications:
 
 - **High-dimensional statistics and spectral methods:** entrywise estimation, uncertainty quantification, group synchronization, rank aggregation
-- **Trustworthy machine learning:** calibration, domain adaptation under distribution shift, and the reliability of LLM, RAG and agent systems
+- **Trustworthy machine learning:** domain adaptation under distribution shift
 - **Applied statistical learning:** conversion modeling from sparse and delayed signals, feature learning, and measurement in online advertising
 
 This is my [CV](/files/CV.pdf).
