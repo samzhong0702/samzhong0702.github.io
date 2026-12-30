@@ -7,6 +7,10 @@ header:
   og_image: "research/ecdf.png"
 ---
 
+# Preprints
+
+**Z. Zhong**, S. Ling, ["High-Order Perturbation and Inference for Low-Rank Models: A Unified and Deterministic Framework"](https://arxiv.org/abs/2612.36419). arXiv:2612.36419, 2026. In submission.
+
 # Publications
 
 {% include publications.md %}
